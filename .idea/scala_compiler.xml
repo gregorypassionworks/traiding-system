@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <option name="separateProdTestSources" value="true" />
+    <profile name="sbt 1" modules="Akka2Zio,Akka2Zio.main,Akka2Zio.test,TradingSystem,TradingSystem.main,TradingSystem.test" />
+  </component>
+</project>
