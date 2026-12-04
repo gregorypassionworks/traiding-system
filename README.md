@@ -1,4 +1,4 @@
-# traiding-system
+# trading-system
 
 A lightweight FX trading system built with Scala, Akka Typed Actors, ZIO, and Akka HTTP.  
 It exposes a single HTTP endpoint for submitting trades, routes them through pricing and risk actors, and demonstrates a ZIO-powered application lifecycle.
